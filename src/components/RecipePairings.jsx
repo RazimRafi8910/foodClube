@@ -1,53 +1,22 @@
 import React, { useState } from 'react';
-import { 
-  Sparkles, 
-  Clock, 
-  Utensils, 
-  Flame, 
-  ChevronRight, 
-  Download,
-  CheckCircle2 
-} from 'lucide-react';
+import { Clock, ChevronRight } from 'lucide-react';
 import { DIP_PAIRINGS } from '../data/recipesData';
 
-export default function RecipePairings({ onShowToast }) {
+export default function RecipePairings() {
   const [expandedDip, setExpandedDip] = useState(null);
-
-  const handleDownloadGuide = () => {
-    if (onShowToast) {
-      onShowToast({
-        type: 'success',
-        message: '🎉 Free "Artisanal Air-Fryer Snack & Dip Handbook" (PDF) sent to your downloads!'
-      });
-    }
-  };
 
   return (
     <section id="recipes" className="py-20 bg-stone-50/70 relative border-t border-stone-200/60">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Heading */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-14 gap-6">
-          <div>
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold uppercase tracking-wider mb-2.5">
-              <Sparkles className="w-3.5 h-3.5 text-amber-600" />
-              <span>Gourmet Dip Pairings</span>
-            </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black text-stone-900 tracking-tight font-heading">
-              Elevate Your Snack Platter
-            </h2>
-            <p className="mt-2 text-stone-600 text-sm sm:text-base max-w-xl">
-              Turn frozen snacks into a five-star dining experience with our chef-crafted 3-minute dips and sauces.
-            </p>
-          </div>
-
-          <button
-            onClick={handleDownloadGuide}
-            className="self-start md:self-end px-5 py-3 rounded-2xl bg-white border border-stone-300 text-stone-800 hover:text-orange-600 hover:border-orange-300 shadow-sm text-xs sm:text-sm font-bold flex items-center gap-2 transition-all"
-          >
-            <Download className="w-4 h-4 text-orange-600" />
-            <span>Download Free Party Platter Guide</span>
-          </button>
+        <div className="mb-14 max-w-2xl">
+          <h2 className="text-4xl sm:text-5xl text-[#2a1216] font-heading">
+            Elevate Your Snack Platter
+          </h2>
+          <p className="mt-3 text-[#5c463f] text-sm sm:text-base max-w-xl">
+            Turn frozen snacks into a five-star dining experience with our chef-crafted 3-minute dips and sauces.
+          </p>
         </div>
 
         {/* 3 Dip Cards */}

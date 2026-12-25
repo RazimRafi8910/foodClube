@@ -1,6 +1,5 @@
 import React from 'react';
 import { 
-  Flame, 
   MapPin, 
   Phone, 
   Mail, 
@@ -17,7 +16,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-stone-950 text-stone-300 pt-16 pb-12 border-t border-stone-800">
+    <footer className="bg-[#3a1018] text-stone-300 pt-16 pb-12">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Main Footer Content Grid */}
@@ -25,14 +24,11 @@ export default function Footer() {
           
           {/* Brand Info & Mission (2 cols) */}
           <div className="lg:col-span-2 space-y-4">
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-2xl bg-gradient-to-tr from-orange-600 via-amber-500 to-yellow-400 flex items-center justify-center text-white shadow-lg">
-                <Flame className="w-6 h-6" />
-              </div>
-              <span className="text-2xl font-black text-white font-heading tracking-tight">
-                FOOD<span className="text-orange-500">CLUBE</span>
-              </span>
-            </div>
+            <img
+              src="/kissa-logo.jpg"
+              alt="Kissa — Premium Food Products"
+              className="h-20 w-auto"
+            />
 
             <p className="text-xs sm:text-sm text-stone-400 leading-relaxed max-w-sm">
               FoodClube is a premier Indian FMCG frozen snacks brand dedicated to bringing artisanal, restaurant-quality crisp delicacies to homes. Flash-frozen with sub-zero IQF technology at -38°C for pure taste with zero preservatives.
@@ -84,7 +80,7 @@ export default function Footer() {
               <li><a href="#recipes" className="hover:text-orange-400 transition-colors">Party Platter Dips</a></li>
               <li><a href="#stores" className="hover:text-orange-400 transition-colors">Distribution &amp; Stockists</a></li>
               <li><a href="#contact" className="hover:text-orange-400 transition-colors">Exports &amp; Hotel / Cafe Inquiry</a></li>
-              <li><a href="#faq" className="hover:text-orange-400 transition-colors">Shelf Life &amp; Storage Tips</a></li>
+              <li><a href="#quality" className="hover:text-orange-400 transition-colors">Shelf Life &amp; Storage Tips</a></li>
             </ul>
           </div>
 
