@@ -1,9 +1,15 @@
 import React from 'react';
-import { Flame, Sparkles, ShoppingBag } from 'lucide-react';
+import { 
+  Flame, 
+  Sparkles, 
+  ArrowRight,
+  ShieldCheck,
+  ShoppingBag
+} from 'lucide-react';
 import ProductCard from './ProductCard';
 import { PRODUCTS_DATA } from '../data/productsData';
 
-export default function ProductShowcase({ onWhereToBuy }) {
+export default function ProductShowcase({ onSelectProduct, onOpenTimer, onWhereToBuy }) {
   // Top 3 bestsellers
   const bestsellers = [
     PRODUCTS_DATA[0], // Artisanal Punjabi Samosa
@@ -36,6 +42,8 @@ export default function ProductShowcase({ onWhereToBuy }) {
             <ProductCard
               key={product.id}
               product={product}
+              onSelect={onSelectProduct}
+              onOpenTimer={onOpenTimer}
               onWhereToBuy={onWhereToBuy}
             />
           ))}

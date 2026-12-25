@@ -7,6 +7,7 @@ import ProductModal from './components/ProductModal';
 import QualityTech from './components/QualityTech';
 import CookingGuide from './components/CookingGuide';
 import RecipePairings from './components/RecipePairings';
+import Testimonials from './components/Testimonials';
 import StoreLocator from './components/StoreLocator';
 import FAQSection from './components/FAQSection';
 import Newsletter from './components/Newsletter';
@@ -71,7 +72,10 @@ export default function App() {
 
       <main className="flex-1">
         {/* 1. Hero Section */}
-        <Hero />
+        <Hero 
+          onOpenVideoModal={() => setIsVideoModalOpen(true)}
+          onSelectProduct={(p) => setSelectedProduct(p)}
+        />
 
         {/* 2. Brand Story / About Us Teaser Section */}
         <AboutStory 
@@ -98,7 +102,10 @@ export default function App() {
           onShowToast={showToast}
         />
 
-        {/* 7. Store Locator / "Where to Buy" Banner & Pincode Checker */}
+        {/* 7. Customer Testimonials & Social Proof Hashtag Wall */}
+        <Testimonials />
+
+        {/* 8. Store Locator / "Where to Buy" Banner & Pincode Checker */}
         <StoreLocator 
           onShowToast={showToast}
         />
