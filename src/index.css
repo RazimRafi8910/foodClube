@@ -7,7 +7,7 @@
   --color-orange-300: #c99684;
   --color-orange-400: #a85a68;
   --color-orange-500: #8b3044;
-  --color-orange-600: #6e1c2c;
+  --color-orange-600: #660808;
   --color-orange-700: #5a1624;
   --color-orange-800: #3f1019;
   --color-orange-900: #2a0b11;
@@ -43,7 +43,7 @@
 }
 
 .glass-nav {
-  background: rgba(110, 28, 44, 0.94);
+  background: rgba(102, 8, 8, 0.94);
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
 }
@@ -60,5 +60,5 @@
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #6e1c2c;
+  background: #660808;
 }

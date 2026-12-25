@@ -34,26 +34,52 @@ export const DIP_PAIRINGS = [
   }
 ];
 
+// export const COOKING_STEPS = [
+//   {
+//     step: '01',
+//     title: 'Zero Thawing Needed',
+//     subtitle: 'Straight From Freezer To Cooker',
+//     description: 'Never thaw FoodClube snacks in the fridge or at room temperature! Cooking directly from frozen preserves moisture, guarantees crispy edges, and prevents sogginess.',
+//     icon: 'Snowflake'
+//   },
+//   {
+//     step: '02',
+//     title: 'Choose Your Crunch Style',
+//     subtitle: 'Air Fry, Deep Fry, or Oven Bake',
+//     description: 'Whether you want a guilt-free 0-oil air-fry crunch in 8 mins or a classic golden deep fry in 4 mins, our snacks are engineered to excel in all methods.',
+//     icon: 'Flame'
+//   },
+//   {
+//     step: '03',
+//     title: 'Rest 60 Seconds & Savor',
+//     subtitle: 'Maximum Flakiness & Cheese Pull',
+//     description: 'Let your hot snacks rest on paper towels or a wire rack for 60 seconds before biting. This seals the outer crunch and locks the juicy steam inside.',
+//     icon: 'Sparkles'
+//   }
+// ];
+
+
+
 export const COOKING_STEPS = [
   {
     step: '01',
-    title: 'Zero Thawing Needed',
-    subtitle: 'Straight From Freezer To Cooker',
-    description: 'Never thaw FoodClube snacks in the fridge or at room temperature! Cooking directly from frozen preserves moisture, guarantees crispy edges, and prevents sogginess.',
+    title: 'Take From Freezer',
+    subtitle: 'Ready When You Are',
+    description: 'Take the frozen snacks directly out of the freezer and get them ready for cooking.',
     icon: 'Snowflake'
   },
   {
     step: '02',
-    title: 'Choose Your Crunch Style',
-    subtitle: 'Air Fry, Deep Fry, or Oven Bake',
-    description: 'Whether you want a guilt-free 0-oil air-fry crunch in 8 mins or a classic golden deep fry in 4 mins, our snacks are engineered to excel in all methods.',
-    icon: 'Flame'
+    title: 'Wait 5–6 Minutes',
+    subtitle: 'Let Them Rest Briefly',
+    description: 'Allow the snacks to rest for about 5–6 minutes at room temperature before frying.',
+    icon: 'Clock'
   },
   {
     step: '03',
-    title: 'Rest 60 Seconds & Savor',
-    subtitle: 'Maximum Flakiness & Cheese Pull',
-    description: 'Let your hot snacks rest on paper towels or a wire rack for 60 seconds before biting. This seals the outer crunch and locks the juicy steam inside.',
-    icon: 'Sparkles'
+    title: 'Deep Fry for 10 Minutes',
+    subtitle: 'Golden, Crispy & Delicious',
+    description: 'Heat frying oil and cook the snacks for approximately 10 minutes until they are golden and crispy.',
+    icon: 'Flame'
   }
 ];

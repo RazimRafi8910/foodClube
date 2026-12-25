@@ -41,7 +41,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#f7f3ee] text-[#2c1818] flex flex-col font-sans selection:bg-[#6e1c2c] selection:text-[#f6efe6]">
+    <div className="min-h-screen bg-[#f7f3ee] text-[#2c1818] flex flex-col font-sans selection:bg-[#660808] selection:text-[#f6efe6]">
       {/* Toast Notification Container */}
       <Toast toast={toast} onClose={() => setToast(null)} />
 

@@ -7,7 +7,7 @@ export default function Hero() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-24">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           <div>
-            <p className="text-[11px] tracking-[0.32em] uppercase text-[#6e1c2c]">
+            <p className="text-[11px] tracking-[0.32em] uppercase text-[#660808]">
               Premium food products
             </p>
             <h1 className="mt-5 text-5xl sm:text-6xl lg:text-7xl text-[#2a1216] leading-[0.95] font-heading">
@@ -18,7 +18,7 @@ export default function Hero() {
             </p>
             <a
               href="#snacks"
-              className="mt-8 inline-flex items-center gap-2 px-7 py-3.5 text-sm tracking-wide text-[#f6efe6] bg-[#6e1c2c] hover:bg-[#541522] transition-colors"
+              className="mt-8 inline-flex items-center gap-2 px-7 py-3.5 text-sm tracking-wide text-[#f6efe6] bg-[#660808] hover:bg-[#660808] transition-colors"
             >
               Explore our snacks
               <ArrowRight className="w-4 h-4" />

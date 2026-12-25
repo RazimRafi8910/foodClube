@@ -31,7 +31,7 @@ export default function ProductCard({ product, onSelect, onWhereToBuy }) {
           {product.subCategory}
         </p>
         <h3 className="mt-2 text-2xl text-[#2a1216] font-heading leading-tight">
-          <button type="button" onClick={() => onSelect(product)} className="text-left hover:text-[#6e1c2c]">
+          <button type="button" onClick={() => onSelect(product)} className="text-left hover:text-[#660808]">
             {product.name}
           </button>
         </h3>
@@ -59,7 +59,7 @@ export default function ProductCard({ product, onSelect, onWhereToBuy }) {
           <button
             type="button"
             onClick={() => onWhereToBuy(product)}
-            className="px-5 py-2.5 text-sm text-[#f6efe6] bg-[#6e1c2c] hover:bg-[#541522] transition-colors"
+            className="px-5 py-2.5 text-sm text-[#f6efe6] bg-[#660808] hover:bg-[#660808] transition-colors"
           >
             Buy
           </button>

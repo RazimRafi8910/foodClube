@@ -21,20 +21,17 @@ export default function Navbar() {
 
   return (
     <header
-      className={`sticky top-0 z-40 transition-all duration-300 ${
-        isScrolled ? 'bg-[#5a1624]/95 backdrop-blur-md' : 'bg-[#6e1c2c]'
-      }`}
+      className={`sticky top-0 z-40 transition-all duration-300 ${isScrolled ? 'bg-[#660808]/95 backdrop-blur-md' : 'bg-[#660808]'
+        }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 sm:h-[4.5rem]">
           <a href="#home" className="flex items-center shrink-0">
-            <span className="block h-14 w-44 overflow-hidden">
-              <img
-                src="/kissa-logo.jpg"
-                alt="Kissa — Premium Food Products"
-                className="h-44 w-44 max-w-none object-cover object-center -mt-[4.6rem]"
-              />
-            </span>
+            <img
+              src="/Gemini_Generated_Image_ac174583bed607da.png"
+              alt="Kissa — Premium Food Products"
+              className="h-12 w-auto object-contain"
+            />
           </a>
 
           <nav className="hidden md:flex items-center gap-8">
@@ -52,7 +49,7 @@ export default function Navbar() {
           <div className="hidden md:block">
             <a
               href="#stores"
-              className="inline-flex px-5 py-2 text-sm tracking-wide text-[#6e1c2c] bg-[#f6efe6] hover:bg-white transition-colors"
+              className="inline-flex px-5 py-2 text-sm tracking-wide text-[#660808] bg-[#f6efe6] hover:bg-white transition-colors"
             >
               Order now
             </a>
@@ -84,7 +81,7 @@ export default function Navbar() {
             <a
               href="#stores"
               onClick={() => setMobileMenuOpen(false)}
-              className="mt-3 text-center px-4 py-2.5 text-sm text-[#6e1c2c] bg-[#f6efe6]"
+              className="mt-3 text-center px-4 py-2.5 text-sm text-[#660808] bg-[#f6efe6]"
             >
               Order now
             </a>

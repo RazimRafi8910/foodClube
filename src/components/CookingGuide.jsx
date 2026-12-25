@@ -3,10 +3,7 @@ import {
   Snowflake,
   Flame,
   Sparkles,
-  AlertTriangle,
-  Utensils
 } from 'lucide-react';
-import CookingTimerWidget from './CookingTimerWidget';
 import { COOKING_STEPS } from '../data/recipesData';
 
 export default function CookingGuide({ onShowToast }) {
