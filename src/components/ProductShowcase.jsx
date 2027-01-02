@@ -6,7 +6,7 @@ export default function ProductShowcase({ onSelectProduct, onWhereToBuy }) {
   const bestsellers = [
     PRODUCTS_DATA[0],
     PRODUCTS_DATA[1],
-    PRODUCTS_DATA[3],
+    PRODUCTS_DATA[2],
   ];
 
   return (
